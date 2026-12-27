@@ -1,0 +1,27 @@
+DELETE THESE FROM YOUR GITHUB REPO - they are exact duplicates of files that are kept (checked byte-for-byte):
+
+data_paths_1.py
+data_paths_7b04ee.py
+device_control_1.py
+gallery_utils_1.py
+gallery_utils_bc247d.py
+history_utils_1.py
+history_utils_b76538.py
+model3d_utils_1.py
+notifier_utils_1.py
+request_utils_1.py
+request_utils_7ad99c.py
+requirements_025869.txt
+requirements_1.txt
+sidebar_utils_1.py
+start_on_pc_1.sh
+study_utils_1.py
+syllabus_utils_1.py
+syllabus_utils_b94565.py
+system_tools_1.py
+time_utils_1.py
+time_utils_84a9f1.py
+web_tools_066fcc.py
+web_tools_1.py
+
+Also delete: face_unlock.py and the folder face_scan_component/ (face unlock was removed), sketchfab_utils.py (renamed to library3d_utils.py).
